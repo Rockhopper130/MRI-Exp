@@ -1,0 +1,56 @@
+# ===================================================================
+#  .gitignore for Python Projects
+# ===================================================================
+
+# --- Python Virtual Environments ---
+venv/
+.venv/
+env/
+.env/
+
+# --- Python Bytecode and Caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Build, Distribution, and Packaging ---
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+*.whl
+
+# --- Model Checkpoints and Artifacts ---
+*.pth
+*.pt
+*.onnx
+best_model.pth
+
+# --- Jupyter & IPython Notebooks ---
+.ipynb_checkpoints
+
+# --- Testing and Coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- IDE and Editor Configurations ---
+.vscode/
+.idea/
+
+# --- OS-specific files ---
+.DS_Store
+Thumbs.db
+
+# --- Local Data, Logs, and Temp Files ---
+# Ignore the temporary image slices from your tester
+old/tester/tmp_slices/
+tester/tmp_slices/
+
+logs/*
+
+# --- Weights & Biases ---
+wandb/
+debug.log
+debug-internal.log
